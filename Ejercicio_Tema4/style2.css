@@ -1,0 +1,98 @@
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    margin: 0;
+    background-color: #f8f8f8;
+    color: #333;
+}
+
+header {
+    background-color: #000000;
+    color: white;
+    padding: 2em 0;
+    text-align: center;
+    border-bottom: 5px solid #f9a600;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+    font-weight: 300;
+}
+
+main {
+    max-width: 900px;
+    margin: 3em auto;
+    padding: 2em;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+#profile {
+    display: flex;
+    align-items: center;
+    margin-bottom: 3em;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 2em;
+}
+
+#profile-picture img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 3em;
+    border: 5px solid #1e4c7a;
+}
+
+#profile-info {
+    font-size: 1.1em;
+    padding-left: 5em;
+}
+
+#profile-info p {
+    margin: 0.8em 0;
+}
+
+#profile-info strong {
+    color: #1e4c7a;
+}
+
+#links h2 {
+    color: #1e4c7a;
+    border-bottom: 2px solid #f9a600;
+    padding-bottom: 0.5em;
+    margin-bottom: 1.5em;
+}
+
+#links ul {
+    list-style: none;
+    padding: 0;
+}
+
+#links li {
+    margin-bottom: 1.2em;
+}
+
+#links a {
+    text-decoration: none;
+    color: #1e4c7a;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+#links a:hover {
+    color: #f9a600;
+}
+
+#profile-info a {
+    text-decoration: none;
+    color: black;
+    font-size: 0.9em;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+#profile-info a:hover {
+    color: #f9a600;
+}
